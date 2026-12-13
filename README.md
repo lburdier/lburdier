@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2733,100:8fa0b0&height=190&section=header&text=Lucas%20Burdier&fontSize=50&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Developer%20%C2%B7%203D%20Artist%20%C2%B7%20Lyon%2C%20France&descSize=17&descAlignY=58" width="100%" alt="Lucas Burdier">
 
-<a href="https://github.com/lburdier"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=8FA0B0&center=true&vCenter=true&width=620&lines=Computer+Science+student+at+YNOV+Lyon;Blender+Multiplayer%3A+edit+one+scene+together%2C+live;witness360%3A+camera+tracking+with+a+360+witness+cam;Building+EasyUV%2C+an+open-source+UV+unwrapper+in+Rust;easyuv-lint%3A+lint+your+3D+assets+in+CI;Desktop+tools%2C+web+systems+and+3D+assets;Looking+for+contributors%3A+come+build+with+me" alt="Typing intro"></a>
+<a href="https://github.com/lburdier"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=8FA0B0&center=true&vCenter=true&width=620&lines=Computer+Science+student+at+YNOV+Lyon;Light+Sweep%3A+a+car-commercial+studio+in+one+click;Liquid+Metal+Morph%3A+any+shape+poured+in+chrome;A+shelf+of+free+Blender+add-ons;Blender+Multiplayer%3A+edit+one+scene+together%2C+live;witness360%3A+camera+tracking+with+a+360+witness+cam;Building+EasyUV%2C+an+open-source+UV+unwrapper+in+Rust;easyuv-lint%3A+lint+your+3D+assets+in+CI;Desktop+tools%2C+web+systems+and+3D+assets;Looking+for+contributors%3A+come+build+with+me" alt="Typing intro"></a>
 
 [![Website](https://img.shields.io/badge/lburdier.fr-portfolio-8fa0b0?style=flat-square&logo=googlechrome&logoColor=white)](https://lburdier.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--burdier-8fa0b0?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasburdier/)
@@ -20,18 +20,45 @@
 Precision over decoration. I work at the intersection of technical rigor and cinematic sensibility: building desktop tools and web systems, crafting 3D assets, and designing experiences with deliberate restraint.
 
 - Studying Computer Science at **YNOV Lyon**
-- New: **[Blender Multiplayer](https://github.com/lburdier/blender-multiplayer)**, a Blender add-on to edit the same scene together in real time, on a LAN or over the internet with a private invite link
-- New: **[witness360](https://github.com/lburdier/witness360-releases)**, a Windows and Mac app that tracks a shot with the help of a 360 camera mounted on the rig, then sends the camera and a matched HDRI to Blender
+- New: **[Light Sweep](https://github.com/lburdier/light-sweep)**, a Blender add-on that drops any object into a dark car studio with moving light and films it as a fourteen-shot commercial, in one click
+- New: **[Liquid Metal Morph](https://github.com/lburdier/liquid-metal-morph)**, a Blender add-on that turns any curve, text or mesh into liquid chrome that pours into the shape, all in Geometry Nodes
+- Publishing a whole **[shelf of Blender add-ons](#blender-add-ons)**: procedural New York buildings, an FPV drone camera, camera culling, vehicle and mech rigs, all free with automatic updates
+- **[Blender Multiplayer](https://github.com/lburdier/blender-multiplayer)**, a Blender add-on to edit the same scene together in real time, on a LAN or over the internet with a private invite link
+- **[witness360](https://github.com/lburdier/witness360-releases)**, a Windows and Mac app that tracks a shot with the help of a 360 camera mounted on the rig, then sends the camera and a matched HDRI to Blender
+- **[CoForge](https://github.com/lburdier/CoForge)**, real-time collaborative 3D modelling for Windows, with a real-time renderer and a GPU path tracer
 - Building **[EasyUV](https://github.com/lburdier/EasyUV)**, an open-source automatic UV unwrapper in Rust, with a Blender add-on
 - Shipping **[easyuv-lint](https://github.com/lburdier/easyuv-lint)**: a CLI and GitHub Action that catches broken 3D assets (UV overlaps, texel density, polycount, scale) on every pull request
 - Developing **[The Worst Roommate](https://github.com/lburdier/TheWorstRoommate)**, a PS1-style psychological horror game
-- Shipping Windows apps with automatic updates: CV GEN, Umbra Editor, Claude Bridge
+- Shipping Windows apps with automatic updates: CV GEN, CoForge, FPV Drone Pilot, Umbra Editor, Claude Bridge
 
 > **Let's build something together.** EasyUV welcomes contributors of every level: Rust, Python (Blender add-on), geometry, UI, docs and translations. Pick an issue, open a PR, or just say hi on [LinkedIn](https://www.linkedin.com/in/lucasburdier/).
 
 ---
 
 ## Latest projects
+
+### Light Sweep
+
+**A car-commercial studio for any object, in one click.** Select a mesh or a whole imported car, click Light Sweep: the object stands on a floor that curves into a wall, in front of a red glow, with a red rim light, a big softbox and soft light bars that sweep across it so the highlights keep running over the surface. **Camera Sequence** then films it like a car commercial: fourteen shots in fourteen seconds, with profiles, close-ups, macros, a push on the nose and a pull back, the light timed to every shot. Two more looks: a red studio that follows the camera and a white cyclo with real soft shadows. All Geometry Nodes, nothing to bake. Blender 4.3+.
+
+[![Download](https://img.shields.io/github/v/release/lburdier/light-sweep?style=flat-square&label=download&color=8fa0b0)](https://github.com/lburdier/light-sweep/releases/latest)
+[![Website](https://img.shields.io/badge/film%20%26%20guide-lburdier.fr-7a9080?style=flat-square&logo=blender&logoColor=white)](https://lburdier.fr/light-sweep/)
+
+<p align="center">
+  <a href="https://github.com/lburdier/light-sweep"><img src="https://raw.githubusercontent.com/lburdier/light-sweep/main/docs/img/film.jpg" width="100%" alt="Light Sweep demo film"></a>
+  <br><sub><b>Light Sweep</b>: three frames of the demo film, the profile in front of the red glow, the push on the nose, the orbit round the tail</sub>
+</p>
+
+### Liquid Metal Morph
+
+**Any curve, text or mesh, poured in liquid chrome.** Droplets fly in, gather into one blob, then pour into the shape and set. Built entirely with Geometry Nodes: no fluid simulation, nothing to bake, scrub the timeline freely. Made first for the animation of my own logo, then turned into a one-click add-on. Blender 4.3+.
+
+[![Download](https://img.shields.io/github/v/release/lburdier/liquid-metal-morph?style=flat-square&label=download&color=8fa0b0)](https://github.com/lburdier/liquid-metal-morph/releases/latest)
+
+<p align="center">
+  <a href="https://github.com/lburdier/liquid-metal-morph"><img src="https://raw.githubusercontent.com/lburdier/liquid-metal-morph/main/docs/img/stages.jpg" width="100%" alt="Liquid Metal Morph stages"></a>
+  <br><sub><b>Liquid Metal Morph</b>: droplets, blob, pour, set shape</sub>
+</p>
 
 ### Blender Multiplayer
 
@@ -71,12 +98,54 @@ Precision over decoration. I work at the intersection of technical rigor and cin
 
 ---
 
+## Blender add-ons
+
+Free, open source, installed by dropping the zip into Blender. Most of them update themselves from their GitHub releases, after checking the file's SHA-256.
+
+| Add-on | What it does | Blender | Release |
+|---|---|---|---|
+| **[Light Sweep](https://github.com/lburdier/light-sweep)** | Dark car studio with moving light and a fourteen-shot commercial camera sequence, in one click | 4.3+ | [![](https://img.shields.io/github/v/release/lburdier/light-sweep?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/light-sweep/releases/latest) |
+| **[Liquid Metal Morph](https://github.com/lburdier/liquid-metal-morph)** | Any curve, text or mesh poured in liquid chrome, Geometry Nodes only | 4.3+ | [![](https://img.shields.io/github/v/release/lburdier/liquid-metal-morph?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/liquid-metal-morph/releases/latest) |
+| **[Blender Multiplayer](https://github.com/lburdier/blender-multiplayer)** | Several people editing one scene live, on a LAN or over the internet | 4.2+ | [![](https://img.shields.io/github/v/release/lburdier/blender-multiplayer?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/blender-multiplayer/releases/latest) |
+| **[Procedural Buildings](https://github.com/lburdier/procedural-buildings)** | Early 20th-century New York buildings, whole streets and light background cities, modelled by code with procedural wear | 4.2+ | [![](https://img.shields.io/github/v/release/lburdier/procedural-buildings?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/procedural-buildings/releases/latest) |
+| **[FPV Drone](https://github.com/lburdier/fpv-drone)** | Fly a camera like an FPV drone (radio, gamepad or keyboard) and record the flight as keyframes, with live diagrams and a Claude AI pilot over MCP | 4.2+ | [![](https://img.shields.io/github/v/release/lburdier/fpv-drone?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/fpv-drone/releases/latest) |
+| **[Camera Culling Plan](https://github.com/lburdier/camera-culling-plan)** | Hides everything the camera never sees during a shot, shadows included, with a full report and one-click restore | 4.2+ | [![](https://img.shields.io/github/v/release/lburdier/camera-culling-plan?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/camera-culling-plan/releases/latest) |
+| **[Robot Mech Animator](https://github.com/lburdier/robot-mech-animator)** | Bipedal mech rig with planted-foot locomotion, PS4 or keyboard driving, navmesh AI, gatling and rocket FX, military paint and decals | 5.0+ | [![](https://img.shields.io/github/v/release/lburdier/robot-mech-animator?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/robot-mech-animator/releases/latest) |
+| **[Black Hawk Rig](https://github.com/lburdier/bh-heli-rig)** | UH-60 helicopter rig: rotor spool-up, blade pitch and droop, hover, doors and navigation LEDs | 4.2+ | [![](https://img.shields.io/github/v/release/lburdier/bh-heli-rig?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/bh-heli-rig/releases/latest) |
+| **[Jeep Commander Rig](https://github.com/lburdier/jc-commander-rig)** | Drive the Jeep with keyboard, gamepad or a curve: suspension, Ackermann steering, lights, wind on the canvas | 4.4+ | [![](https://img.shields.io/github/v/release/lburdier/jc-commander-rig?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/jc-commander-rig/releases/latest) |
+| **[Ducati Monster Moto Rig](https://github.com/lburdier/ducati-moto-rig)** | Motorcycle riding computed frame by frame (engine, gearbox, brakes, suspension, lean), keyed on the skeleton, FBX export to Unreal | 5.0+ | [![](https://img.shields.io/github/v/release/lburdier/ducati-moto-rig?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/ducati-moto-rig/releases/latest) |
+| **[Valise Rig](https://github.com/lburdier/valise-rig)** | Controls and animation presets for a headset case rig, with automatic cable inertia | 4.4+ | [![](https://img.shields.io/github/v/release/lburdier/valise-rig?style=flat-square&label=&color=8fa0b0)](https://github.com/lburdier/valise-rig/releases/latest) |
+
+Companion app: **[FPV Drone Pilot](https://github.com/lburdier/fpv-drone-pilot)**, a standalone Windows FPV simulator that flies over a Blender scene and sends the camera back as Alembic, `.blend` or a take for the FPV Drone add-on.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/procedural-buildings"><img src="https://raw.githubusercontent.com/lburdier/procedural-buildings/main/docs/rue_lower_east_side.jpg" alt="Procedural Buildings street"></a><br><sub><b>Procedural Buildings</b>: a Lower East Side street, generated</sub></td>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/procedural-buildings"><img src="https://raw.githubusercontent.com/lburdier/procedural-buildings/main/docs/styles.jpg" alt="Procedural Buildings styles"></a><br><sub><b>Procedural Buildings</b>: six styles, two seeds each</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/fpv-drone"><img src="https://raw.githubusercontent.com/lburdier/fpv-drone/main/docs/interface.png" alt="FPV Drone in Blender"></a><br><sub><b>FPV Drone</b>: the recorded flight path and the panel</sub></td>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/bh-heli-rig"><img src="https://raw.githubusercontent.com/lburdier/bh-heli-rig/main/doc/captures/portes_ouvertes.jpg" alt="Black Hawk Rig"></a><br><sub><b>Black Hawk Rig</b>: cockpit and cabin doors open</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/liquid-metal-morph"><img src="https://raw.githubusercontent.com/lburdier/liquid-metal-morph/main/docs/img/examples.jpg" alt="Liquid Metal Morph examples"></a><br><sub><b>Liquid Metal Morph</b>: a knot and Suzanne, mid-pour and set</sub></td>
+    <td width="50%" align="center"><a href="https://github.com/lburdier/light-sweep"><img src="https://raw.githubusercontent.com/lburdier/light-sweep/main/docs/img/looks.jpg" alt="Light Sweep looks"></a><br><sub><b>Light Sweep</b>: the three looks</sub></td>
+  </tr>
+</table>
+
+---
+
 ## Featured projects
 
 <div align="center">
 
+<a href="https://github.com/lburdier/light-sweep"><img src="assets/cards/pin-light-sweep.svg" width="400" alt="Light Sweep"></a>
+<a href="https://github.com/lburdier/liquid-metal-morph"><img src="assets/cards/pin-liquid-metal-morph.svg" width="400" alt="Liquid Metal Morph"></a>
 <a href="https://github.com/lburdier/blender-multiplayer"><img src="assets/cards/pin-blender-multiplayer.svg" width="400" alt="Blender Multiplayer"></a>
 <a href="https://github.com/lburdier/witness360-releases"><img src="assets/cards/pin-witness360-releases.svg" width="400" alt="witness360"></a>
+<a href="https://github.com/lburdier/procedural-buildings"><img src="assets/cards/pin-procedural-buildings.svg" width="400" alt="Procedural Buildings"></a>
+<a href="https://github.com/lburdier/fpv-drone"><img src="assets/cards/pin-fpv-drone.svg" width="400" alt="FPV Drone"></a>
+<a href="https://github.com/lburdier/CoForge"><img src="assets/cards/pin-coforge.svg" width="400" alt="CoForge"></a>
 <a href="https://github.com/lburdier/EasyUV"><img src="assets/cards/pin-easyuv.svg" width="400" alt="EasyUV"></a>
 <a href="https://github.com/lburdier/easyuv-lint"><img src="assets/cards/pin-easyuv-lint.svg" width="400" alt="easyuv-lint"></a>
 <a href="https://github.com/lburdier/cv-gen"><img src="assets/cards/pin-cv-gen.svg" width="400" alt="CV GEN"></a>
@@ -87,6 +156,7 @@ Precision over decoration. I work at the intersection of technical rigor and cin
 
 **Also shipping**
 
+- **[FPV Drone Pilot](https://github.com/lburdier/fpv-drone-pilot)**: standalone FPV simulator for Windows, flies over a Blender scene and sends the camera back to Blender.
 - **[Umbra Editor](https://github.com/lburdier/Umbra_Engine-releases)**: retro horror game editor for Windows (Direct3D 11).
 - **[Claude Bridge](https://github.com/lburdier/claude-bridge-releases)**: multi-account Claude manager for Windows, with a Code workspace, node-based workflows and token stats.
 

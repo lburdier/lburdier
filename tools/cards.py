@@ -10,7 +10,8 @@ import urllib.request
 from xml.sax.saxutils import escape
 
 USER = "lburdier"
-PINS = ["blender-multiplayer", "witness360-releases", "EasyUV", "easyuv-lint", "cv-gen",
+PINS = ["light-sweep", "liquid-metal-morph", "blender-multiplayer", "witness360-releases",
+        "procedural-buildings", "fpv-drone", "CoForge", "EasyUV", "easyuv-lint", "cv-gen",
         "instagrowth", "TheWorstRoommate"]
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "cards")
 TITLE, ICON, TEXT, BORDER = "#8fa0b0", "#7a9080", "#aaaaaa", "#8fa0b0"
@@ -22,13 +23,25 @@ COLORS = {"Python": "#3572A5", "Rust": "#dea584", "TypeScript": "#3178c6", "Java
           "HLSL": "#aace60", "Blade": "#f7523f", "Dart": "#00B4AB", "Swift": "#F05138",
           "PLpgSQL": "#336790", "TSQL": "#e38c00"}
 # Names shown on the cards (the repository stays the link target)
-NAMES = {"witness360-releases": "witness360"}
+NAMES = {"witness360-releases": "witness360", "light-sweep": "Light Sweep",
+         "liquid-metal-morph": "Liquid Metal Morph", "procedural-buildings": "Procedural Buildings",
+         "fpv-drone": "FPV Drone"}
 # English descriptions for the cards (the repositories describe themselves in French)
 DESCRIPTIONS = {
     "blender-multiplayer": "Edit the same Blender scene together in real time, on a LAN or over the "
                            "internet with an invite link (Blender 4.2+ / 5.x).",
     "witness360-releases": "Camera tracking helped by a 360 witness camera on the rig, sent to Blender "
                            "with a matched HDRI. Windows and Mac.",
+    "light-sweep": "Blender add-on: any object in a dark car studio with moving light, filmed as a "
+                   "car commercial in one click.",
+    "liquid-metal-morph": "Blender add-on: any curve, text or mesh poured in liquid chrome, Geometry "
+                          "Nodes only, nothing to bake.",
+    "procedural-buildings": "Blender add-on: early 1900s New York buildings, streets and background "
+                            "cities, modelled by code.",
+    "fpv-drone": "Blender add-on: fly a camera like an FPV drone with a radio, gamepad or keyboard "
+                 "and record it as keyframes.",
+    "CoForge": "Real-time collaborative 3D modelling for Windows, with a real-time renderer and a "
+               "GPU path tracer.",
 }
 # Language shown when the repository only holds release files
 LANG_OVERRIDE = {"witness360-releases": "Python"}
